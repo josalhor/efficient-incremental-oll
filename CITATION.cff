@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying AAAI 2027 paper when using this solver."
+title: "Incr OLL C++"
+type: software
+authors: &authors
+  - family-names: "Salvia Hornos"
+    given-names: "Josep Maria"
+  - family-names: "Ignatiev"
+    given-names: "Alexey"
+  - family-names: "Marques-Silva"
+    given-names: "Joao"
+repository-code: "https://github.com/josalhor/efficient-incremental-oll"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Efficient Incrementality in Core-Guided MaxSAT"
+  authors: *authors
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
